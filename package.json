@@ -1,0 +1,15 @@
+{
+    "name": "vr_frontend",
+    "version": "1.0.0",
+    "scripts": {
+        "test:open": "npx cypress open",
+        "test": "npx cypress run",
+        "test:chrome": "npx cypress run --browser chrome",
+        "test:firefox": "npx cypress run --browser firefox"
+    },
+    "devDependencies": {
+        "cypress": "^14.5.3",
+        "dotenv": "^16.4.5",
+        "typescript": "^5.6.2"
+    }
+}
